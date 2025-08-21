@@ -33,4 +33,4 @@ CSS3 (Flexbox + Grid + Media Queries)
 
 📥 Getting Started
 
-Clone the repository: 
+Clone the repository:  https://aman83verma.github.io/StudySyn-Website/
